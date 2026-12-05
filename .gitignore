@@ -1,0 +1,36 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+*.egg-info/
+
+# Environment & Secrets
+.env
+.env.local
+.env.*.local
+
+# SQLite database & transient files (regenerated locally via pipeline; contains personal CV/drafts)
+data/*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Local runtime & outbox artifacts
+data/outbox/
+data/cache/
+*.eml
+
+# Frontend
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/dist/
+*.tsbuildinfo
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
